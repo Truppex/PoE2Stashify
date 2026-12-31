@@ -1,0 +1,26 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# Build output (the EXE goes to GitHub Releases, not into the repository)
+build/
+dist/
+
+# Local data and old versions
+backup-*/
+/cache/
+/config.json
+*.log
+
+# Icon working files (only the finished app.ico and the source picture are kept)
+icon-source/divine-orb*.png
+icon-source/app-old.ico
+icon-source/divinechad-cutout.png
+
+# Development files: stay on this PC, not in the repository
+tests/
+scans/
+tools/
+icon-source/
+start.bat

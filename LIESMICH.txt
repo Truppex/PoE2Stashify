@@ -1,0 +1,61 @@
+Stashify 1.3 (Beta)
+===================
+Zeigt in Path of Exile 2 direkt im Stash, was deine Items wert sind.
+Die Oberfläche startet auf Englisch. Auf Deutsch umstellen: Settings > General > Language > Deutsch.
+
+START
+1. Stashify.exe starten, egal wo sie liegt. Sie ist eine einzelne Datei, eine Installation ist nicht nötig.
+   Der Start dauert ein paar Sekunden, weil sich die EXE dabei kurz in einen Temp-Ordner entpackt.
+2. Beim ersten Start Sprache, Farben, Tasten und Design einstellen oder den Standard übernehmen.
+3. Im Spiel den Stash öffnen und F7 drücken. Nach einem Tab-Wechsel einfach noch einmal F7 drücken,
+   die Werte werden dann neu gelesen. Esc blendet die Werte aus (Esc geht trotzdem ans Spiel).
+
+Das Spiel muss im Fenstermodus oder randlos laufen, ohne HDR.
+Einstellungen und Beenden: Symbol neben der Uhr (evtl. hinter dem kleinen Pfeil).
+
+WERTEFENSTER
+- Oben: Gesamtwert des Tabs, derselbe Wert in der anderen Währung und wie sich der Wert
+  des Tabs in den letzten 7 Tagen verändert hat.
+- Stash gesamt: Wert aller Tabs, die du gelesen hast, mit heutigen Preisen, und die Änderung
+  seit gestern (bzw. seit dem letzten Tag, an dem du gelesen hast).
+- Darunter die Anteile je Kategorie und Verkaufstipps (★): Items, die in 7 Tagen stark
+  gestiegen sind und rege gehandelt werden.
+- Tabelle: Rang, Anzahl, Stückpreis, 7-Tage-Verlauf und Gesamtwert, wertvollste zuerst.
+- Maus über eine Zeile: Die Items werden im Stash weiß umrandet, unten stehen Details.
+- Knopf ⧉ oben rechts: kopiert die Tabelle, z. B. zum Einfügen in Excel oder Discord.
+- „~“ = wenig Handel, Preis schwankt.  „?“ = Item nicht sicher erkannt.  „★“ = Verkaufstipp.
+
+EINSTELLUNGEN
+- Allgemein: Liga, Einheit (automatisch, Exalted oder Divine), Sprache (English/Deutsch, Standard: English).
+- Tasten: Lesen, Ausblenden, nur Wertefenster, Einstellungen; Esc zum Ausblenden an/aus.
+- Farben: Farben und Grenzen der Preisschilder im Stash.
+- Design: „Standard“ oder „Kosmisch“ (Sternenhimmel). Die Sterne lassen sich anhalten.
+- Stash: Gesamtwert mit Verlauf, gemerkte Tabs (einzeln vergessen), Export in die
+  Zwischenablage oder als CSV für Excel, Verkaufstipps ab wie viel Prozent, und ob Items mit
+  wenig Handel in den Summen mitzählen.
+
+STASH GESAMT, GUT ZU WISSEN
+- Das Programm kann die Namen der Tabs nicht lesen. Es erkennt einen Tab am Inhalt wieder
+  (gleiche Items an gleicher Stelle). Hast du einen Tab fast ganz umgeräumt, zählt er als neuer
+  Tab; den alten Eintrag kannst du unter Einstellungen > Stash mit ✕ vergessen.
+- Spezial-Tabs (Currency, Essence, Fragments ...) werden über ihre Art erkannt. Mehrere Tabs
+  derselben Art zählen deshalb als einer.
+
+HINWEISE
+- Noch in Entwicklung: Fehler und falsche Werte können vorkommen.
+- Windows kann beim ersten Start warnen, weil das Programm nicht signiert ist.
+- Preise kommen von poe.ninja und sind Richtwerte. Uniques, Waystones, Flasks, Relics und
+  Tablets haben dort keinen festen Preis und werden nicht bewertet.
+- Quad-Tabs und Gem-Stufen werden nicht immer richtig erkannt.
+- Das Programm liest den Bildschirm nur einmal je Tastendruck, um die Items zu erkennen. Es sendet keine Eingaben ans Spiel und lädt nichts hoch.
+- Dieses Produkt steht in keiner Verbindung zu Grinding Gear Games und wird nicht von GGG unterstützt oder empfohlen.
+  This product isn't affiliated with or endorsed by Grinding Gear Games in any way. Nutzung auf eigenes Risiko.
+- Einstellungen, Preise und der gemerkte Stash liegen in %APPDATA%\Stashify.
+  Zum Entfernen diesen Ordner und den Programmordner löschen.
+- Früher hieß das Programm „PoE2 Stash-Werte“. Beim ersten Start übernimmt Stashify Einstellungen und Stash aus
+  %APPDATA%\PoE2-Stash-Werte; der alte Ordner bleibt unverändert und kann danach gelöscht werden.
+
+Stashify © 2027 Truppex, MIT-Lizenz (siehe LICENSE): frei nutzbar, auch verändert, solange der Lizenztext mit
+meinem Namen dabeibleibt.
+
+Lage der Slots in den Spezial-Tabs: Exile-UI von Lailloken (MIT-Lizenz), siehe LICENSE-Exile-UI.txt.
